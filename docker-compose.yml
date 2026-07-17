@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  # ============================================================
+  # FRONTEND
+  # ============================================================
+  frontend:
+    build: .
+    container_name: imeymat-frontend
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - VITE_API_URL=http://backend:8000
+    depends_on:
+      - backend
+
+  # ============================================================
+  # BACKEND (SOLO PARA METADATOS)
+  # ============================================================
+  backend:
+    build: ./backend  # ← Ruta donde está tu backend con los 3 programas
+    container_name: imeymat-backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    volumes:
+      - ./backend:/app  # Para desarrollo (opcional)

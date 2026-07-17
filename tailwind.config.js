@@ -1,0 +1,57 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'accent-ia': '#0d9488',
+        'surface-container-low': '#f4f3f7',
+        'surface-container-high': '#e9e7eb',
+        'surface-container-lowest': '#ffffff',
+        'surface-variant': '#e3e2e6',
+        'bg-alt': '#f7fafc',
+        'on-surface-variant': '#43474e',
+        'on-primary': '#ffffff',
+        'on-tertiary': '#ffffff',
+        'text-muted': '#4a5568',
+        'text-subtle': '#718096',
+        'on-surface': '#1a1c1e',
+        'primary': '#002045',
+        'secondary': '#1960a3',
+        'error': '#e53e3e',
+        'outline-variant': '#c4c6cf',
+        'background': '#faf9fd',
+        'tint-blue': '#ebf4ff',
+        'primary': '#0a2463',
+        'accent-ia': '#00b894',
+        'secondary': '#1e3a8a',
+      },
+      spacing: {
+        'margin-screen': '24px',
+        'block-gap': '24px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'xxl': '32px',
+        'huge': '48px',
+      },
+      fontFamily: {
+        'body': ['Inter', 'sans-serif'],
+      },
+      fontSize: {
+        'body': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'h1': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'h3': ['15px', { lineHeight: '1.5', fontWeight: '600' }],
+        'small': ['12px', { lineHeight: '1.5', fontWeight: '400' }],
+        'caption': ['11px', { lineHeight: '1.4', fontWeight: '400' }],
+        'display': ['30px', { lineHeight: '1.2', fontWeight: '600' }],
+      },
+    },
+  },
+  plugins: [],
+}
